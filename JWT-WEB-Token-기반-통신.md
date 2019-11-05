@@ -60,6 +60,7 @@ AAA(Header).BBB(Payload).CCC(Signature)
 2. 토큰은 Client Side에서 관리해야하기 때문에 **토큰을 저장해야 한다.**
 
 
-
+#### Reference
+https://sanghaklee.tistory.com/47
 
 ---
