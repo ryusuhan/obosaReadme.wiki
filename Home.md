@@ -94,9 +94,16 @@ obosa.ssafy.io
 
 ## ● OBOSA WIKI 바로가기
 **OBOSA의 개발 과정을 알아보세요!**
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
-- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)
+- [git workflow](https://github.com/ryusuhan/obosaReadme/wiki/git-workflow)<br />
+- [git commit rule](https://github.com/ryusuhan/obosaReadme/wiki/git-Commit-Rule)<br />
+- [ENUM 적용하기](https://github.com/ryusuhan/obosaReadme/wiki/Enum-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)<br />
+- [이메일 인증 구현](https://github.com/ryusuhan/obosaReadme/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D)<br />
+- [아임포트 결제 연동](https://github.com/ryusuhan/obosaReadme/wiki/%EC%95%84%EC%9E%84%ED%8F%AC%ED%8A%B8-%EA%B2%B0%EC%A0%9C-%EB%AA%A8%EB%93%88-%EC%97%B0%EB%8F%99)<br />
+- [JWT WEB Token 기반 통신](https://github.com/ryusuhan/obosaReadme/wiki/JWT-WEB-Token-%EA%B8%B0%EB%B0%98-%ED%86%B5%EC%8B%A0)<br />
+- [MAVEN 대신 GRADLE 사용하기](https://github.com/ryusuhan/obosaReadme/wiki/Maven-%EB%8C%80%EC%8B%A0-Gradle-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)<br />
+- [DB Replication](https://github.com/ryusuhan/obosaReadme/wiki/DB-Replication)<br />
+- [암호화](https://github.com/ryusuhan/obosaReadme/wiki/%EB%8B%A8%EB%B0%A9%ED%96%A5-%ED%95%B4%EC%8B%B1-%EC%95%94%ED%98%B8%ED%99%94-&-%EB%8C%80%EC%B9%AD%ED%82%A4-%EC%95%94%ED%98%B8%ED%99%94-%EA%B0%9C%EB%B0%9C)<br />
+- [Logback을 이용한 Log 관리](https://github.com/ryusuhan/obosaReadme/wiki/Logback%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%9C-Log-%EA%B4%80%EB%A6%AC)<br />
+- [Redis로 Caching하기](https://github.com/ryusuhan/obosaReadme/wiki/Redis%EB%A1%9C-Caching%ED%95%98%EA%B8%B0)<br />
+- [Jenkins로 CI/CD 구현하기](https://github.com/ryusuhan/obosaReadme/wiki/Jenkins%EB%A1%9C-CI-CD-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)<br />
+- [Nginx](https://github.com/ryusuhan/obosaReadme/wiki/Nginx)<br />
